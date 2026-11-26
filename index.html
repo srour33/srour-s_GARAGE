@@ -2,12 +2,129 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GARAGE</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 25px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            color: #e63946;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            padding: 100px 60px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #e63946;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 30px;
+            background-color: #e63946;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .cars {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .cars h2 {
+            font-size: 35px;
+        }
+
+        .car-card {
+            background: #222;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 400px;
+            border-radius: 12px;
+        }
+
+        .car-card h3 {
+            color: #e63946;
+            font-size: 25px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            border-top: 1px solid #333;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Welcome to GARAGE 🏎‍🟀</h1>
-    <p>Our first car website.</p>
+    <header>
+        <div class="logo">GARAGE.</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#cars">Cars</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>DRIVE YOUR <span>DREAM.</span></h1>
+        <p>Explore the world of performance and engineering.</p>
+        <a href="#cars" class="button">Explore Garage</a>
+    </section>
+
+    <section class="cars" id="cars">
+        <h2>Featured Car</h2>
+
+        <div class="car-card">
+            <h3>BMW M4</h3>
+            <p>Power. Precision. Performance.</p>
+            <p>Engine: 3.0L Twin-Turbo</p>
+            <p>Power: 510 HP</p>
+        </div>
+    </section>
+
+    <footer id="about">
+        GARAGE. — Built for car enthusiasts.
+    </footer>
 
 </body>
 </html>
